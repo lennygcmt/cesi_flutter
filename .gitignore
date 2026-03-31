@@ -1,0 +1,6 @@
+*
+!.gitignore
+!application/
+!application/**
+!documentations/
+!documentations/*
